@@ -246,9 +246,12 @@ const releaseAsset = () => `${project}/releases`;
               <div class="install-row">
                 <dt>Windows</dt>
                 <dd>
+                  <p><a class="install-link" href={`${project}/releases/latest`} data-release-asset="windows_setup.exe"><span aria-hidden="true">↓</span> Download Windows Setup (.exe)</a></p>
+                  <p class="text-on-surface-variant">Recommended for most Windows users. Setup selects the right build for your PC, adds Surge to PATH, and helps set up the bundled Nerd Font.</p>
                   <span class="install-method">WinGet</span>
                   <InstallCommand label="Windows install">winget install surge-downloader.surge</InstallCommand>
-                  <ul aria-label="Windows downloads">
+                  <span class="install-method">Portable ZIPs</span>
+                  <ul aria-label="Portable Windows downloads">
                     <li><a class="install-link" href={releaseAsset()} data-release-asset="windows_amd64.zip"><span aria-hidden="true">↓</span> x64 (.zip with .exe)</a></li>
                     <li><a class="install-link" href={releaseAsset()} data-release-asset="windows_arm64.zip"><span aria-hidden="true">↓</span> ARM64 (.zip with .exe)</a></li>
                     <li><a class="install-link" href={releaseAsset()} data-release-asset="windows_386.zip"><span aria-hidden="true">↓</span> 32-bit (.zip with .exe)</a></li>
